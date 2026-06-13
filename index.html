@@ -1,0 +1,1224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>AUTOMATA AI — Intelligent Business Automation</title>
+<meta name="description" content="AI Agents, WhatsApp Automation, Lead Generation and Business Growth Systems. Built by Hun Lyngdoh. Go live in 48 hours."/>
+<meta property="og:title" content="AUTOMATA AI — Intelligent Business Automation"/>
+<meta property="og:description" content="AI Agents that qualify leads, book appointments and grow your revenue 24/7. Starting from ₹4,999."/>
+<meta property="og:type" content="website"/>
+<meta property="og:image" content="https://automataai.co/og-image.jpg"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="AUTOMATA AI — Intelligent Business Automation"/>
+<meta name="twitter:description" content="AI Agents that work 24/7 so you don't have to."/>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%233b1fa8'/><circle cx='16' cy='16' r='5' stroke='white' stroke-width='1.5' fill='none'/><circle cx='16' cy='16' r='2' fill='white'/><line x1='16' y1='4' x2='16' y2='10' stroke='white' stroke-width='1.5' stroke-linecap='round'/><line x1='16' y1='22' x2='16' y2='28' stroke='white' stroke-width='1.5' stroke-linecap='round'/><line x1='4' y1='16' x2='10' y2='16' stroke='white' stroke-width='1.5' stroke-linecap='round'/><line x1='22' y1='16' x2='28' y2='16' stroke='white' stroke-width='1.5' stroke-linecap='round'/></svg>"/>
+<!-- Google Analytics placeholder -->
+<!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script> -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#050510;--bg2:#0a0a1a;--bg3:#0f0f22;--acc:#7c3aed;--acc2:#a855f7;--acc3:#06b6d4;--t1:#fff;--t2:#a0a0a0;--t3:#555;--bdr:rgba(255,255,255,.08);--grad:linear-gradient(135deg,#7c3aed,#2563eb,#06b6d4)}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--t1);overflow-x:hidden;line-height:1.6}
+::-webkit-scrollbar{width:3px}::-webkit-scrollbar-track{background:var(--bg)}::-webkit-scrollbar-thumb{background:var(--acc)}
+.page{display:none}.page.active{display:block}
+#ldr{position:fixed;inset:0;z-index:9999;background:var(--bg);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:20px;transition:opacity .6s,visibility .6s}
+#ldr.gone{opacity:0;visibility:hidden;pointer-events:none}
+.ll{font-family:'Syne',sans-serif;font-size:2rem;font-weight:800;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.lb{width:200px;height:2px;background:rgba(255,255,255,.06);border-radius:2px;overflow:hidden}
+.lf{height:100%;width:0;background:var(--grad);animation:lfa 1.5s ease forwards}
+@keyframes lfa{to{width:100%}}
+.lt{font-size:.7rem;color:var(--t3);letter-spacing:.14em;text-transform:uppercase}
+#ptc{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.7}
+#bg3d{position:fixed;inset:0;z-index:0;pointer-events:none}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px 40px;display:flex;align-items:center;justify-content:space-between;transition:all .3s}
+nav.sc{background:rgba(5,5,16,0.88);backdrop-filter:blur(24px);border-bottom:1px solid rgba(124,58,237,0.2);padding:14px 40px}
+.nlogo{font-family:'Syne',sans-serif;font-size:1.3rem;font-weight:800;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;cursor:pointer;border:none;background-color:transparent}
+.nl{display:flex;gap:28px;list-style:none}
+.nl button,.nl a{color:var(--t2);font-size:.875rem;font-weight:500;background:none;border:none;cursor:pointer;text-decoration:none;transition:color .2s;font-family:'Inter',sans-serif}
+.nl button:hover,.nl a:hover{color:#fff}
+.ncta{padding:10px 22px;background:var(--grad);border:none;border-radius:8px;color:#fff;font-family:'Inter',sans-serif;font-size:.85rem;font-weight:700;cursor:pointer;transition:opacity .2s,transform .2s}
+.ncta:hover{opacity:.9;transform:translateY(-1px)}
+.hbg{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px}
+.hbg span{display:block;width:22px;height:2px;background:#fff;border-radius:2px;transition:all .3s}
+.mob{display:none;position:fixed;top:58px;left:0;right:0;background:rgba(10,10,10,.98);backdrop-filter:blur(20px);border-bottom:1px solid var(--bdr);padding:24px;z-index:99;flex-direction:column;gap:18px}
+.mob.open{display:flex}
+.mob button,.mob a{color:var(--t2);font-size:1rem;font-weight:500;background:none;border:none;cursor:pointer;text-decoration:none;font-family:'Inter',sans-serif;text-align:left;transition:color .2s}
+.mob button:hover,.mob a:hover{color:#fff}
+.bp{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 28px;border-radius:8px;font-family:'Inter',sans-serif;font-size:.9rem;font-weight:700;cursor:pointer;border:none;background:var(--grad);color:#fff;transition:all .3s;text-decoration:none;box-shadow:0 4px 24px rgba(124,58,237,0.4)}
+.bp:hover{opacity:.95;transform:translateY(-3px);box-shadow:0 8px 40px rgba(124,58,237,0.6)}
+.bs{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 28px;border-radius:8px;font-family:'Inter',sans-serif;font-size:.9rem;font-weight:600;cursor:pointer;background:transparent;color:#fff;border:1px solid rgba(255,255,255,.15);transition:all .2s;text-decoration:none}
+.bs:hover{border-color:rgba(255,255,255,.4);background:rgba(255,255,255,.05);transform:translateY(-2px)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.sec{padding:100px 0;position:relative}
+.stag{font-size:.7rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--acc2);margin-bottom:14px;display:block}
+.stitle{font-family:'Syne',sans-serif;font-size:clamp(1.9rem,4vw,2.8rem);font-weight:800;letter-spacing:-.03em;line-height:1.1;margin-bottom:16px}
+.ssub{font-size:.95rem;color:var(--t2);line-height:1.8;font-weight:300;max-width:580px}
+.tc{text-align:center}.tc .ssub{margin:0 auto}
+.grad{background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s ease}
+.rv.vis{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}.d4{transition-delay:.4s}.d5{transition-delay:.5s}
+.divl{height:1px;background:linear-gradient(90deg,transparent,rgba(124,58,237,.3),transparent);max-width:1100px;margin:0 auto}
+/* HERO */
+.hero{min-height:100vh;display:flex;align-items:center;padding:140px 24px 80px;position:relative;overflow:hidden;background:transparent}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse at 65% 50%,rgba(124,58,237,.12) 0%,transparent 60%),radial-gradient(ellipse at 20% 80%,rgba(6,182,212,.07) 0%,transparent 50%)}
+.hero-in{max-width:1100px;margin:0 auto;width:100%}
+.htag{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;background:rgba(124,58,237,.12);border:1px solid rgba(124,58,237,.3);border-radius:6px;font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--acc2);margin-bottom:28px}
+.dot-live{width:7px;height:7px;border-radius:50%;background:#22c55e;box-shadow:0 0 8px #22c55e;animation:pl 2s infinite;display:inline-block}
+@keyframes pl{0%,100%{box-shadow:0 0 8px #22c55e}50%{box-shadow:0 0 16px #22c55e,0 0 30px rgba(34,197,94,.3)}}
+.htitle{font-family:'Syne',sans-serif;font-size:clamp(2.6rem,6vw,4.8rem);font-weight:800;line-height:1.04;letter-spacing:-.04em;margin-bottom:24px;max-width:780px}
+.hsub{font-size:1.05rem;color:var(--t2);line-height:1.8;margin-bottom:36px;max-width:540px;font-weight:300}
+.hchecks{display:flex;flex-wrap:wrap;gap:10px 24px;margin-bottom:40px}
+.hck{display:flex;align-items:center;gap:8px;font-size:.87rem;color:var(--t2)}
+.hck::before{content:'';width:16px;height:16px;border-radius:50%;background:rgba(124,58,237,.15);border:1px solid rgba(124,58,237,.35);display:flex;align-items:center;justify-content:center;flex-shrink:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2 6l3 3 5-5' stroke='%23a855f7' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:center;background-size:10px}
+.hbtns{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:56px}
+.hstats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,0.06);border:1px solid rgba(124,58,237,0.2);border-radius:12px;overflow:hidden;max-width:520px;backdrop-filter:blur(16px)}
+.hstat{background:rgba(255,255,255,0.03);padding:20px 22px}
+.hstat-n{font-family:'Syne',sans-serif;font-size:1.8rem;font-weight:800;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;line-height:1}
+.hstat-l{font-size:.73rem;color:var(--t3);margin-top:4px}
+/* HERO ORB */
+.hv{display:flex;align-items:center;justify-content:center}
+.ow{position:relative;width:320px;height:320px}
+.oc{position:absolute;inset:52px;border-radius:50%;background:radial-gradient(circle at 35% 35%,rgba(168,85,247,.9) 0%,rgba(124,58,237,.7) 30%,rgba(37,99,235,.5) 65%,rgba(6,182,212,.25) 100%);box-shadow:0 0 60px rgba(124,58,237,.6),0 0 120px rgba(124,58,237,.3);animation:oc 4s ease-in-out infinite}
+@keyframes oc{0%,100%{transform:scale(1)}50%{transform:scale(1.06);box-shadow:0 0 80px rgba(124,58,237,.75),0 0 150px rgba(124,58,237,.35)}}
+.or{position:absolute;border-radius:50%;border:1px solid transparent}
+.r1{inset:34px;border-color:rgba(124,58,237,.4);animation:rr 8s linear infinite}
+.r2{inset:14px;border-color:rgba(37,99,235,.22);animation:rr 13s linear infinite reverse;border-style:dashed}
+.r3{inset:0;border-color:rgba(6,182,212,.12);animation:rr 18s linear infinite}
+@keyframes rr{to{transform:rotate(360deg)}}
+.chip{position:absolute;padding:7px 12px;background:rgba(15,15,15,.85);backdrop-filter:blur(12px);border:1px solid var(--bdr);border-radius:10px;font-size:.72rem;font-weight:600;white-space:nowrap}
+.c1{top:8px;left:-10px;animation:cf 4s ease-in-out infinite}
+.c2{top:95px;right:-18px;animation:cf 5s ease-in-out infinite 1s}
+.c3{bottom:68px;left:0;animation:cf 6s ease-in-out infinite .5s}
+.c4{bottom:8px;right:-10px;animation:cf 4.5s ease-in-out infinite 1.5s}
+@keyframes cf{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+/* VIDEO */
+
+/* FEATURES */
+.fg{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:52px}
+.fc{padding:32px 28px;background:rgba(255,255,255,0.04);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.08);border-radius:16px;transition:all .35s}
+.fc:hover{background:rgba(124,58,237,0.1);border-color:rgba(124,58,237,0.35);transform:translateY(-5px);box-shadow:0 20px 60px rgba(124,58,237,0.2)}
+.fi{font-size:1.5rem;margin-bottom:16px;display:block}
+.fct{font-family:'Syne',sans-serif;font-size:.95rem;font-weight:700;margin-bottom:8px}
+.fcd{font-size:.84rem;color:var(--t2);line-height:1.7;font-weight:300}
+/* AGENTS */
+.ag{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:52px}
+.ac{padding:26px 18px;background:rgba(255,255,255,0.04);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.08);border-radius:12px;text-align:center;cursor:pointer;transition:all .3s;font-family:'Inter',sans-serif;color:#fff;position:relative;overflow:hidden}
+.ac::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:var(--grad);transform:scaleX(0);transition:transform .3s}
+.ac:hover{border-color:rgba(124,58,237,.4);transform:translateY(-5px);background:var(--bg3)}
+.ac:hover::after{transform:scaleX(1)}
+.aci{font-size:2rem;margin-bottom:12px;display:block}
+.acn{font-family:'Syne',sans-serif;font-size:.84rem;font-weight:700;margin-bottom:8px;line-height:1.3}
+.acd{font-size:.73rem;color:var(--t2);line-height:1.6;font-weight:300;margin-bottom:14px}
+.lma{font-size:.74rem;font-weight:600;color:var(--acc2)}
+/* HOW */
+.hw-bg{background:rgba(5,5,16,0.7);border-top:1px solid var(--bdr);border-bottom:1px solid var(--bdr);backdrop-filter:blur(2px)}
+.tl{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:60px;position:relative}
+.tl::before{content:'';position:absolute;top:30px;left:12%;right:12%;height:1px;background:linear-gradient(90deg,var(--acc),var(--acc3))}
+.ts{display:flex;flex-direction:column;align-items:center;gap:14px;padding:0 16px;position:relative}
+.tn{width:60px;height:60px;border-radius:50%;background:var(--bg);border:1px solid rgba(124,58,237,.4);display:flex;align-items:center;justify-content:center;font-size:1.2rem;position:relative;z-index:1;transition:all .3s}
+.ts:hover .tn{border-color:var(--acc);box-shadow:0 0 24px rgba(124,58,237,.4);transform:scale(1.1)}
+.tsl{font-size:.65rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--acc2)}
+.tst{font-family:'Syne',sans-serif;font-weight:700;font-size:.9rem;text-align:center;line-height:1.3}
+.tsd{font-size:.78rem;color:var(--t2);text-align:center;line-height:1.65;font-weight:300}
+/* BOOKING */
+.book-sec{padding:100px 0}
+.book-wrap{max-width:960px;margin:0 auto;padding:0 24px}
+.book-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:56px;align-items:start;margin-top:52px}
+.book-info h3{font-family:'Syne',sans-serif;font-size:1.35rem;font-weight:800;margin-bottom:12px;letter-spacing:-.02em}
+.book-info p{font-size:.9rem;color:var(--t2);line-height:1.75;font-weight:300;margin-bottom:28px}
+.bperks{display:flex;flex-direction:column;gap:14px}
+.bperk{display:flex;align-items:flex-start;gap:12px}
+.bperk-ico{width:36px;height:36px;border-radius:8px;background:rgba(124,58,237,.12);border:1px solid rgba(124,58,237,.25);display:flex;align-items:center;justify-content:center;font-size:.9rem;flex-shrink:0}
+.bperk-text strong{display:block;font-size:.84rem;font-weight:600;margin-bottom:2px}
+.bperk-text span{font-size:.77rem;color:var(--t2);font-weight:300}
+.blinks{display:flex;flex-direction:column;gap:10px;margin-top:28px}
+.blink{display:flex;align-items:center;gap:10px;padding:12px 16px;background:rgba(255,255,255,0.04);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,0.1);border-radius:10px;text-decoration:none;color:#fff;font-size:.84rem;font-weight:500;transition:all .2s}
+.blink:hover{border-color:rgba(124,58,237,.4);background:var(--bg3)}
+.blink span:first-child{font-size:1.1rem}
+/* CALENDAR */
+.book-form{background:rgba(255,255,255,0.04);backdrop-filter:blur(20px);border:1px solid rgba(124,58,237,0.2);border-radius:16px;padding:28px;position:relative;overflow:hidden}
+.book-form::before{content:'';position:absolute;top:-1px;left:20%;right:20%;height:2px;background:var(--grad);border-radius:2px}
+.form-title{font-family:'Syne',sans-serif;font-size:1.05rem;font-weight:700;margin-bottom:4px}
+.form-sub{font-size:.78rem;color:var(--t2);margin-bottom:20px;font-weight:300}
+.cal-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.cal-nav{background:var(--bg3);border:1px solid var(--bdr);border-radius:6px;width:30px;height:30px;display:flex;align-items:center;justify-content:center;cursor:pointer;color:#fff;font-size:.85rem;transition:border-color .2s}
+.cal-nav:hover{border-color:rgba(124,58,237,.4)}
+.cal-month{font-family:'Syne',sans-serif;font-size:.88rem;font-weight:700}
+.cal-dh-row{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;margin-bottom:6px}
+.cal-dh{font-size:.6rem;font-weight:600;color:var(--t3);text-align:center;padding:3px;letter-spacing:.06em;text-transform:uppercase}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;margin-bottom:18px}
+.cday{aspect-ratio:1;display:flex;align-items:center;justify-content:center;border-radius:6px;font-size:.76rem;cursor:pointer;transition:all .2s;border:1px solid transparent;font-weight:500}
+.cday.empty,.cday.past{color:var(--t3);cursor:default}
+.cday.avail:hover{background:rgba(124,58,237,.15);border-color:rgba(124,58,237,.3);color:#fff}
+.cday.sel{background:var(--acc);color:#fff;border-color:var(--acc)}
+.cday.today{border-color:rgba(124,58,237,.4);color:var(--acc2)}
+.time-lbl{font-size:.72rem;font-weight:600;color:var(--t3);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px}
+.tslots{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-bottom:18px}
+.tslot{padding:8px 4px;background:var(--bg3);border:1px solid var(--bdr);border-radius:7px;font-size:.74rem;font-weight:600;text-align:center;cursor:pointer;transition:all .2s;color:var(--t2)}
+.tslot:hover{border-color:rgba(124,58,237,.4);color:#fff}
+.tslot.sel{background:rgba(124,58,237,.2);border-color:var(--acc);color:#fff}
+.ffields{display:flex;flex-direction:column;gap:9px;margin-bottom:14px}
+.finput{width:100%;padding:11px 14px;background:var(--bg3);border:1px solid var(--bdr);border-radius:8px;color:#fff;font-family:'Inter',sans-serif;font-size:.84rem;outline:none;transition:border-color .2s}
+.finput:focus{border-color:rgba(124,58,237,.5)}
+.finput::placeholder{color:var(--t3)}
+.bsubmit{width:100%;padding:13px;background:var(--grad);border:none;border-radius:8px;color:#fff;font-family:'Inter',sans-serif;font-size:.9rem;font-weight:700;cursor:pointer;transition:opacity .2s,transform .2s}
+.bsubmit:hover{opacity:.9;transform:translateY(-1px)}
+.bsuccess{display:none;text-align:center;padding:20px}
+.bsuccess h4{font-family:'Syne',sans-serif;font-size:1.05rem;font-weight:800;margin-bottom:8px}
+.bsuccess p{font-size:.82rem;color:var(--t2);font-weight:300;line-height:1.65}
+/* AGENTS PAGE */
+.aph{padding:150px 24px 72px;text-align:center;position:relative;overflow:hidden;background:transparent}
+.aph-bg{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 0%,rgba(124,58,237,.14) 0%,transparent 60%)}
+.apt{font-family:'Syne',sans-serif;font-size:clamp(2.4rem,5vw,4rem);font-weight:800;letter-spacing:-.03em;line-height:1.06;margin-bottom:20px}
+.aps{font-size:1rem;color:var(--t2);max-width:560px;margin:0 auto 40px;line-height:1.75;font-weight:300}
+.sbb{display:flex;justify-content:center;gap:0;max-width:800px;margin:56px auto 0;background:rgba(255,255,255,0.04);backdrop-filter:blur(16px);border:1px solid rgba(124,58,237,0.2);border-radius:12px;overflow:hidden;flex-wrap:wrap}
+.sbitem{flex:1;min-width:140px;background:transparent;padding:24px 16px;text-align:center;border-right:1px solid rgba(255,255,255,0.06)}
+.sbn{font-family:'Syne',sans-serif;font-size:2rem;font-weight:800;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;line-height:1}
+.sbl{font-size:.73rem;color:var(--t3);margin-top:5px}
+.afs{padding:80px 0;border-bottom:1px solid var(--bdr)}
+.afs:last-of-type{border-bottom:none}
+.afin{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;max-width:1100px;margin:0 auto;padding:0 24px}
+.afs:nth-child(even) .afin{direction:rtl}
+.afs:nth-child(even) .afin>*{direction:ltr}
+.abr{display:flex;align-items:center;gap:12px;margin-bottom:20px}
+.aico{width:48px;height:48px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.4rem}
+.anum{font-size:.65rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--t3)}
+.asub-l{font-size:.72rem;font-weight:600}
+.aft{font-family:'Syne',sans-serif;font-size:clamp(1.6rem,3vw,2.2rem);font-weight:800;letter-spacing:-.02em;margin-bottom:14px;line-height:1.1}
+.afd{font-size:.93rem;color:var(--t2);line-height:1.8;margin-bottom:28px;font-weight:300}
+.afl{display:flex;flex-direction:column;gap:10px;margin-bottom:24px}
+.afr{display:flex;align-items:flex-start;gap:10px}
+.ck{width:17px;height:17px;border-radius:50%;background:rgba(124,58,237,.12);border:1px solid rgba(124,58,237,.3);display:flex;align-items:center;justify-content:center;font-size:.6rem;flex-shrink:0;margin-top:2px;color:var(--acc2)}
+.afr span:last-child{font-size:.85rem;color:var(--t2);font-weight:300;line-height:1.5}
+.ipil{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:22px}
+.ipl{padding:5px 12px;background:rgba(255,255,255,.06);border:1px solid var(--bdr);border-radius:6px;font-size:.71rem;font-weight:600;color:var(--t2)}
+.avc{background:rgba(255,255,255,0.04);backdrop-filter:blur(16px);border:1px solid rgba(124,58,237,0.2);border-radius:20px;padding:30px;animation:vcf 6s ease-in-out infinite}
+@keyframes vcf{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.avib{font-size:4rem;display:block;text-align:center;margin-bottom:18px;filter:drop-shadow(0 0 20px rgba(124,58,237,.5))}
+.atll{list-style:none;display:flex;flex-direction:column;gap:8px;margin-bottom:16px}
+.atll li{padding:9px 12px;background:var(--bg3);border:1px solid var(--bdr);border-radius:8px;font-size:.78rem;color:var(--t2);display:flex;align-items:center;gap:9px}
+.tdot{width:5px;height:5px;border-radius:50%;flex-shrink:0;background:var(--acc2)}
+.cdemo{display:flex;flex-direction:column;gap:8px;padding:16px;background:rgba(0,0,0,.4);border-radius:12px;border:1px solid var(--bdr)}
+.cdemo h5{font-size:.64rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--t3);margin-bottom:4px}
+.msg{padding:7px 12px;border-radius:10px;font-size:.77rem;max-width:88%}
+.mu{background:rgba(124,58,237,.2);border:1px solid rgba(124,58,237,.25);color:#fff;align-self:flex-end}
+.ma{background:rgba(255,255,255,.05);border:1px solid var(--bdr);color:var(--t2)}
+/* TESTIMONIALS */
+.tbg{background:rgba(5,5,16,0.75);border-top:1px solid var(--bdr);border-bottom:1px solid var(--bdr);backdrop-filter:blur(2px)}
+.tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:52px}
+.tcard{padding:28px;background:rgba(255,255,255,0.04);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.08);border-radius:12px;transition:all .3s}
+.tcard:hover{border-color:rgba(124,58,237,.4);transform:translateY(-4px);background:rgba(124,58,237,0.08);box-shadow:0 16px 40px rgba(124,58,237,0.15)}
+.stars{color:#f59e0b;font-size:.8rem;margin-bottom:14px;letter-spacing:2px}
+.ttx{font-size:.86rem;color:var(--t2);line-height:1.75;margin-bottom:18px;font-weight:300;font-style:italic}
+.tath{display:flex;align-items:center;gap:10px}
+.tav{width:38px;height:38px;border-radius:50%;background:var(--grad);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.82rem;flex-shrink:0}
+.tan{font-weight:600;font-size:.83rem}
+.tar{font-size:.72rem;color:var(--t3)}
+/* CTA */
+.ctabox{max-width:800px;margin:0 auto;padding:72px 48px;background:rgba(255,255,255,0.04);backdrop-filter:blur(20px);border:1px solid rgba(124,58,237,0.25);border-radius:20px;text-align:center;position:relative;overflow:hidden}
+.ctabox::before{content:'';position:absolute;top:-1px;left:15%;right:15%;height:2px;background:var(--grad)}
+.ctaglow{position:absolute;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(124,58,237,.15),transparent 70%);top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none}
+/* FOOTER */
+footer{border-top:1px solid rgba(124,58,237,0.2);padding:56px 24px 32px;background:rgba(5,5,16,0.85);backdrop-filter:blur(20px)}
+.ftin{max-width:1100px;margin:0 auto}
+.fttop{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;margin-bottom:48px}
+.ftb p{font-size:.84rem;color:var(--t2);line-height:1.7;max-width:260px;font-weight:300;margin:12px 0 20px}
+.soc{display:flex;gap:10px}
+.sb{width:36px;height:36px;border-radius:8px;background:var(--bg2);border:1px solid var(--bdr);display:flex;align-items:center;justify-content:center;font-size:.85rem;cursor:pointer;transition:all .2s;text-decoration:none;color:#fff}
+.sb:hover{border-color:rgba(124,58,237,.4);background:var(--bg3)}
+.fcol h4{font-family:'Syne',sans-serif;font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:16px;color:var(--t2)}
+.fcol ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+.fcol a,.fcol button{font-size:.84rem;color:var(--t3);text-decoration:none;background:none;border:none;cursor:pointer;font-family:'Inter',sans-serif;text-align:left;transition:color .2s;font-weight:300}
+.fcol a:hover,.fcol button:hover{color:#fff}
+.ftbot{display:flex;align-items:center;justify-content:space-between;padding-top:28px;border-top:1px solid var(--bdr);font-size:.78rem;color:var(--t3)}
+/* CHAT */
+.chat-w{position:fixed;bottom:24px;right:24px;z-index:200}
+.chat-btn{width:56px;height:56px;border-radius:50%;background:var(--grad);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:1.3rem;box-shadow:0 8px 32px rgba(124,58,237,.5);transition:transform .2s}
+.chat-btn:hover{transform:scale(1.08)}
+.chat-pop{display:none;position:absolute;bottom:68px;right:0;width:276px;background:rgba(5,5,20,0.85);backdrop-filter:blur(24px);border:1px solid rgba(124,58,237,0.3);border-radius:16px;overflow:hidden;box-shadow:0 16px 60px rgba(0,0,0,.6)}
+.chat-pop.open{display:block}
+.chat-hdr{padding:14px 16px;background:var(--bg3);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--bdr)}
+.chat-hl{display:flex;align-items:center;gap:10px}
+.chat-av{width:34px;height:34px;border-radius:50%;background:var(--grad);display:flex;align-items:center;justify-content:center;font-size:.84rem;font-weight:700}
+.chat-name{font-size:.84rem;font-weight:600}
+.chat-st{font-size:.7rem;color:#22c55e;display:flex;align-items:center;gap:4px}
+.chat-st::before{content:'';width:5px;height:5px;border-radius:50%;background:#22c55e}
+.chat-cl{background:none;border:none;color:var(--t3);cursor:pointer;font-size:1rem;padding:4px}
+.chat-body{padding:14px;display:flex;flex-direction:column;gap:10px}
+.chat-bbl{background:var(--bg3);border:1px solid var(--bdr);border-radius:10px;padding:10px 12px;font-size:.81rem;color:var(--t2);line-height:1.5}
+.chat-acts{display:flex;flex-direction:column;gap:8px;padding:0 14px 14px}
+.chat-act{padding:10px 14px;border-radius:8px;font-size:.81rem;font-weight:600;cursor:pointer;text-align:center;text-decoration:none;transition:all .2s;display:block}
+.ca-wa{background:#25d366;color:#fff;border:none}
+.ca-wa:hover{background:#1da851}
+.ca-em{background:var(--bg3);color:#fff;border:1px solid var(--bdr)}
+.ca-em:hover{border-color:rgba(124,58,237,.4)}
+
+
+
+
+/* FAQ */
+.faq-sec{padding:100px 0}
+.faq-list{max-width:720px;margin:56px auto 0;display:flex;flex-direction:column;gap:12px}
+.faq-item{background:rgba(255,255,255,0.04);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.08);border-radius:14px;overflow:hidden;transition:border-color .3s}
+.faq-item.open{border-color:rgba(124,58,237,0.4)}
+.faq-q{display:flex;align-items:center;justify-content:space-between;padding:20px 24px;cursor:pointer;font-family:Syne,sans-serif;font-size:.95rem;font-weight:700;gap:16px}
+.faq-icon{width:28px;height:28px;border-radius:50%;background:rgba(124,58,237,0.12);border:1px solid rgba(124,58,237,0.3);display:flex;align-items:center;justify-content:center;font-size:.85rem;flex-shrink:0;transition:transform .3s;color:var(--acc2)}
+.faq-item.open .faq-icon{transform:rotate(45deg);background:rgba(124,58,237,0.25)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease,padding .3s}
+.faq-item.open .faq-a{max-height:200px;padding:0 24px 20px}
+.faq-a-text{font-size:.88rem;color:var(--t2);line-height:1.75;font-weight:300}
+
+/* ABOUT */
+.about-sec{padding:100px 0}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;margin-top:56px}
+.about-avatar{width:120px;height:120px;border-radius:50%;background:var(--grad);display:flex;align-items:center;justify-content:center;font-family:Syne,sans-serif;font-size:2.5rem;font-weight:800;margin-bottom:24px;box-shadow:0 0 40px rgba(124,58,237,0.4)}
+.about-name{font-family:Syne,sans-serif;font-size:1.6rem;font-weight:800;letter-spacing:-.02em;margin-bottom:4px}
+.about-title{font-size:.85rem;color:var(--acc2);font-weight:600;margin-bottom:20px;letter-spacing:.06em;text-transform:uppercase}
+.about-text{font-size:.95rem;color:var(--t2);line-height:1.85;font-weight:300;margin-bottom:28px}
+.about-links{display:flex;gap:12px;flex-wrap:wrap}
+.about-link{display:inline-flex;align-items:center;gap:8px;padding:9px 18px;background:rgba(255,255,255,0.05);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,0.1);border-radius:8px;font-size:.8rem;font-weight:600;color:var(--t1);text-decoration:none;transition:all .2s}
+.about-link:hover{border-color:rgba(124,58,237,0.4);background:rgba(124,58,237,0.1);transform:translateY(-2px)}
+.about-visual{background:rgba(255,255,255,0.03);backdrop-filter:blur(16px);border:1px solid rgba(124,58,237,0.2);border-radius:20px;padding:36px;display:flex;flex-direction:column;gap:16px}
+.about-stat-row{display:flex;align-items:center;gap:16px;padding:16px 20px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.07);border-radius:12px}
+.about-stat-icon{font-size:1.5rem;flex-shrink:0}
+.about-stat-val{font-family:Syne,sans-serif;font-size:1.4rem;font-weight:800;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;line-height:1}
+.about-stat-lbl{font-size:.75rem;color:var(--t3);margin-top:2px}
+@media(max-width:900px){.about-grid{grid-template-columns:1fr}}
+
+/* PRICING */
+.pricing-sec{padding:100px 0}
+.pricing-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:860px;margin:56px auto 0}
+.pricing-card{padding:40px 36px;background:rgba(255,255,255,0.04);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,0.1);border-radius:20px;position:relative;overflow:hidden;transition:all .35s}
+.pricing-card:hover{transform:translateY(-6px);box-shadow:0 24px 60px rgba(124,58,237,0.2)}
+.pricing-card.featured{border-color:rgba(124,58,237,0.5);background:rgba(124,58,237,0.08)}
+.pricing-card.featured::before{content:'';position:absolute;top:-1px;left:20%;right:20%;height:2px;background:var(--grad)}
+.pricing-badge{display:inline-block;padding:4px 12px;background:var(--grad);border-radius:100px;font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:16px}
+.pricing-name{font-family:'Syne',sans-serif;font-size:1.1rem;font-weight:700;margin-bottom:8px}
+.pricing-price{font-family:'Syne',sans-serif;font-size:2.8rem;font-weight:800;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;line-height:1;margin-bottom:4px}
+.pricing-period{font-size:.78rem;color:var(--t3);margin-bottom:28px}
+.pricing-features{list-style:none;display:flex;flex-direction:column;gap:12px;margin-bottom:32px}
+.pricing-features li{display:flex;align-items:center;gap:10px;font-size:.86rem;color:var(--t2);font-weight:300}
+.pricing-features li::before{content:'✓';width:18px;height:18px;border-radius:50%;background:rgba(124,58,237,0.15);border:1px solid rgba(124,58,237,0.3);display:flex;align-items:center;justify-content:center;font-size:.6rem;color:var(--acc2);flex-shrink:0}
+@media(max-width:700px){.pricing-grid{grid-template-columns:1fr}}
+
+/* FLOW DIAGRAM */
+.flow-sec{padding:100px 0;background:rgba(5,5,16,0.75);border-top:1px solid var(--bdr);border-bottom:1px solid var(--bdr);backdrop-filter:blur(2px)}
+.flow-wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.flow-diagram{margin-top:56px;background:rgba(255,255,255,0.03);backdrop-filter:blur(16px);border:1px solid rgba(124,58,237,0.2);border-radius:20px;padding:48px 40px;position:relative;overflow:hidden}
+.flow-diagram::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--grad)}
+.flow-row{display:flex;align-items:center;justify-content:center;gap:0;flex-wrap:wrap;margin-bottom:40px}
+.flow-node{display:flex;flex-direction:column;align-items:center;gap:10px;flex:1;min-width:110px;max-width:140px;position:relative}
+.flow-icon{width:64px;height:64px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;border:1px solid rgba(124,58,237,.35);background:rgba(124,58,237,.1);position:relative;z-index:1;transition:all .3s}
+.flow-icon.blue{background:rgba(37,99,235,.1);border-color:rgba(37,99,235,.35)}
+.flow-icon.cyan{background:rgba(6,182,212,.1);border-color:rgba(6,182,212,.35)}
+.flow-icon.green{background:rgba(16,185,129,.1);border-color:rgba(16,185,129,.35)}
+.flow-icon.orange{background:rgba(245,158,11,.1);border-color:rgba(245,158,11,.35)}
+.flow-node:hover .flow-icon{transform:translateY(-4px);box-shadow:0 8px 24px rgba(124,58,237,.3)}
+.flow-label{font-family:'Syne',sans-serif;font-size:.75rem;font-weight:700;text-align:center;color:var(--t1);line-height:1.3}
+.flow-sub{font-size:.65rem;color:var(--t3);text-align:center;line-height:1.4;max-width:100px}
+.flow-arrow{display:flex;align-items:center;justify-content:center;color:rgba(124,58,237,.5);font-size:1.2rem;padding:0 4px;flex-shrink:0;margin-bottom:32px}
+.flow-title-row{display:flex;align-items:center;gap:10px;margin-bottom:32px}
+.flow-step-label{font-size:.65rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--acc2);background:rgba(124,58,237,.1);border:1px solid rgba(124,58,237,.25);padding:4px 10px;border-radius:100px}
+.flow-section-title{font-family:'Syne',sans-serif;font-size:1rem;font-weight:700;color:var(--t1)}
+.flow-divider{height:1px;background:var(--bdr);margin:36px 0}
+.flow-bottom{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.flow-result{padding:20px;background:var(--bg2);border:1px solid var(--bdr);border-radius:12px;text-align:center;transition:border-color .3s,transform .3s}
+.flow-result:hover{border-color:rgba(124,58,237,.4);transform:translateY(-3px)}
+.flow-result-icon{font-size:1.8rem;margin-bottom:10px;display:block}
+.flow-result-title{font-family:'Syne',sans-serif;font-size:.85rem;font-weight:700;margin-bottom:5px}
+.flow-result-desc{font-size:.75rem;color:var(--t3);line-height:1.5;font-weight:300}
+/* PROCESS STEPS */
+.process-row{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:52px}
+.pstep{padding:28px 24px;background:rgba(255,255,255,0.04);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.08);border-radius:16px;position:relative;transition:all .35s}
+.pstep:hover{background:rgba(124,58,237,0.1);border-color:rgba(124,58,237,0.3);transform:translateY(-4px)}
+.pstep-num{font-family:'Syne',sans-serif;font-size:2.5rem;font-weight:800;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;line-height:1;margin-bottom:12px}
+.pstep-title{font-family:'Syne',sans-serif;font-size:.9rem;font-weight:700;margin-bottom:8px}
+.pstep-desc{font-size:.78rem;color:var(--t2);line-height:1.65;font-weight:300}
+/* HERO improvements */
+.hero-badge-row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.hbadge{padding:5px 12px;background:rgba(255,255,255,.06);border:1px solid var(--bdr);border-radius:6px;font-size:.72rem;font-weight:600;color:var(--t2)}
+@media(max-width:900px){
+.flow-row{gap:4px}
+.flow-arrow{font-size:.9rem;padding:0 2px}
+.flow-node{min-width:72px;max-width:90px}
+.flow-icon{width:48px;height:48px;font-size:1.2rem}
+.flow-diagram{padding:28px 20px}
+.flow-bottom{grid-template-columns:1fr}
+.process-row{grid-template-columns:1fr 1fr;gap:1px}
+}
+@media(max-width:520px){
+.flow-node{min-width:60px;max-width:80px}
+.flow-icon{width:42px;height:42px;font-size:1rem;border-radius:10px}
+.flow-label{font-size:.68rem}
+.flow-sub{display:none}
+.process-row{grid-template-columns:1fr}
+}
+
+/* MOBILE */
+@media(max-width:900px){
+nav{padding:14px 20px}nav.sc{padding:10px 20px}
+.nl,.ncta{display:none}.hbg{display:flex}
+.hero{padding:110px 20px 60px}
+.htitle{font-size:clamp(2.2rem,8vw,3rem)}
+.hero-in{display:block}
+.hv{display:none}
+.hstats{max-width:100%}
+.sec{padding:72px 0}
+.fg{grid-template-columns:1fr;gap:1px}
+.ag{grid-template-columns:repeat(2,1fr)}
+.tl{grid-template-columns:1fr 1fr;gap:28px}
+.tl::before{display:none}
+.book-grid{grid-template-columns:1fr;gap:32px}
+.ctabox{padding:40px 24px}
+footer{padding:40px 20px 28px}
+.fttop{grid-template-columns:1fr;gap:28px}
+.ftbot{flex-direction:column;gap:10px;text-align:center}
+.afin{grid-template-columns:1fr!important;gap:36px;direction:ltr!important;padding:0 20px}
+.afs:nth-child(even) .afin{direction:ltr!important}
+.aph{padding:120px 20px 56px}
+.tgrid{grid-template-columns:1fr}
+}
+@media(max-width:520px){
+.ag{grid-template-columns:1fr 1fr}
+.hstats{grid-template-columns:1fr}
+.tl{grid-template-columns:1fr}
+.tslots{grid-template-columns:repeat(3,1fr)}
+}
+</style>
+</head>
+<body>
+<div id="ldr"><div class="ll">AUTOMATA AI</div><div class="lb"><div class="lf"></div></div><div class="lt">Initializing Systems</div></div>
+<canvas id="ptc"></canvas>
+<canvas id="bg3d"></canvas>
+<div style="position:relative;z-index:2">
+
+<!-- URGENCY BANNER -->
+<div style="background:linear-gradient(90deg,rgba(124,58,237,0.95),rgba(37,99,235,0.95));padding:10px 24px;text-align:center;font-size:.82rem;font-weight:600;letter-spacing:.04em;position:relative;z-index:101;backdrop-filter:blur(10px)">
+  🔥 <span style="color:#fde68a">Only 10 onboarding slots available this month.</span> &nbsp;
+  <button onclick="show('home');goTo('#book-sec')" style="background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.4);color:#fff;padding:3px 12px;border-radius:100px;font-size:.75rem;font-weight:700;cursor:pointer;margin-left:8px;transition:background .2s" onmouseover="this.style.background='rgba(255,255,255,.35)'" onmouseout="this.style.background='rgba(255,255,255,.2)'">Book Your Slot →</button>
+</div>
+<nav id="nav">
+  <button class="nlogo" onclick="show('home')" style="display:flex;align-items:center;gap:10px">
+  <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="32" height="32" rx="8" fill="url(#lg1)"/>
+    <circle cx="16" cy="16" r="5" stroke="white" stroke-width="1.5" fill="none"/>
+    <circle cx="16" cy="16" r="2" fill="white"/>
+    <line x1="16" y1="4" x2="16" y2="10" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="16" y1="22" x2="16" y2="28" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="4" y1="16" x2="10" y2="16" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="22" y1="16" x2="28" y2="16" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="8" y1="8" x2="12" y2="12" stroke="#a855f7" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="20" y1="20" x2="24" y2="24" stroke="#a855f7" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="24" y1="8" x2="20" y2="12" stroke="#06b6d4" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="8" y1="24" x2="12" y2="20" stroke="#06b6d4" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M16 13 L17.5 15.5 L16 18 L14.5 15.5 Z" fill="#a855f7" opacity="0.8"/>
+    <defs><linearGradient id="lg1" x1="0" y1="0" x2="32" y2="32"><stop offset="0%" stop-color="#3b1fa8"/><stop offset="100%" stop-color="#1d4ed8"/></linearGradient></defs>
+  </svg>
+  <span>AUTOMATA AI</span>
+</button>
+  <ul class="nl">
+    <li><button onclick="show('home');goTo('#why')">Why Us</button></li>
+    <li><button onclick="show('home');goTo('#agents-sec')">AI Agents</button></li>
+    <li><button onclick="show('home');goTo('#book-sec')">Book a Call</button></li>
+    <li><button onclick="show('home');goTo('.pricing-sec')">Pricing</button></li>
+    <li><button onclick="show('agents')">AI Agents</button></li>
+  </ul>
+  <button class="ncta" onclick="show('home');goTo('#book-sec')">Book Strategy Call</button>
+  <button class="hbg" id="hbg" onclick="togMob()"><span></span><span></span><span></span></button>
+</nav>
+<div class="mob" id="mob">
+  <button onclick="show('home');goTo('#why');closeMob()">Why Us</button>
+  <button onclick="show('home');goTo('#agents-sec');closeMob()">AI Agents</button>
+  <button onclick="show('home');goTo('#book-sec');closeMob()">📅 Book a Call</button>
+  <button onclick="show('agents');closeMob()">⚡ Explore Agents</button>
+  <a href="https://wa.me/917673962811" target="_blank" onclick="closeMob()">💬 WhatsApp Us</a>
+</div>
+
+<!-- HOME PAGE -->
+<div id="page-home" class="page active">
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-in">
+    <div class="htag rv"><span class="dot-live"></span>AI Automation — Live &amp; Ready</div>
+    <h1 class="htitle rv d1">Stop Losing Leads.<br>Start <span class="grad">Automating</span><br>Everything.</h1>
+    <p class="hsub rv d2">AI Agents that qualify leads, book appointments, handle support, and grow your revenue — 24 hours a day, 7 days a week.</p>
+    <div class="hchecks rv d2">
+      <div class="hck">24/7 AI Support</div><div class="hck">Lead Generation</div>
+      <div class="hck">WhatsApp Automation</div><div class="hck">Appointment Booking</div>
+      <div class="hck">Instagram DM Automation</div><div class="hck">Custom AI Agents</div>
+    </div>
+    <div class="hbtns rv d3">
+      <button class="bp" onclick="goTo('#book-sec')">📅 Book Strategy Call →</button>
+      <button class="bs" onclick="show('agents')">▶ See How It Works</button>
+    </div>
+    <div class="hstats rv d4">
+      <div class="hstat"><div class="hstat-n"><span data-t="10000">0</span>+</div><div class="hstat-l">Tasks Automated</div></div>
+      <div class="hstat"><div class="hstat-n"><span data-t="500">0</span>+</div><div class="hstat-l">Businesses Helped</div></div>
+      <div class="hstat"><div class="hstat-n">24/7</div><div class="hstat-l">Always Online</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW AI AUTOMATION WORKS — VISUAL FLOW -->
+<div class="flow-sec">
+  <div class="flow-wrap">
+    <div class="tc rv">
+      <span class="stag">How It Works</span>
+      <h2 class="stitle">See exactly how AI agents <span class="grad">work for your business</span></h2>
+      <p class="ssub">From the moment a customer messages you — to the lead saved in your sheet, the reply sent, and the appointment booked. All automatic.</p>
+    </div>
+
+    <div class="flow-diagram rv d1">
+
+      <!-- ROW 1: INPUT SOURCES -->
+      <div class="flow-title-row">
+        <span class="flow-step-label">Step 1</span>
+        <span class="flow-section-title">Customer Reaches Out</span>
+      </div>
+      <div class="flow-row">
+        <div class="flow-node">
+          <div class="flow-icon">💬</div>
+          <div class="flow-label">WhatsApp</div>
+          <div class="flow-sub">Customer sends a message</div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-node">
+          <div class="flow-icon blue">📸</div>
+          <div class="flow-label">Instagram DM</div>
+          <div class="flow-sub">Lead from your post</div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-node">
+          <div class="flow-icon cyan">🌐</div>
+          <div class="flow-label">Website Chat</div>
+          <div class="flow-sub">Visitor asks a question</div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-node">
+          <div class="flow-icon green">📞</div>
+          <div class="flow-label">Phone / Form</div>
+          <div class="flow-sub">Any channel works</div>
+        </div>
+      </div>
+
+      <div class="flow-divider"></div>
+
+      <!-- ROW 2: AI PROCESSING -->
+      <div class="flow-title-row">
+        <span class="flow-step-label">Step 2</span>
+        <span class="flow-section-title">AI Agent Reads & Understands</span>
+      </div>
+      <div class="flow-row">
+        <div class="flow-node">
+          <div class="flow-icon">🧠</div>
+          <div class="flow-label">AI Reads Message</div>
+          <div class="flow-sub">Understands intent instantly</div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-node">
+          <div class="flow-icon blue">🎯</div>
+          <div class="flow-label">Qualifies Lead</div>
+          <div class="flow-sub">Budget, need, urgency</div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-node">
+          <div class="flow-icon cyan">⚡</div>
+          <div class="flow-label">Decides Action</div>
+          <div class="flow-sub">Book, reply, or escalate</div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-node">
+          <div class="flow-icon green">💬</div>
+          <div class="flow-label">Sends Reply</div>
+          <div class="flow-sub">In under 30 seconds</div>
+        </div>
+      </div>
+
+      <div class="flow-divider"></div>
+
+      <!-- ROW 3: OUTPUTS -->
+      <div class="flow-title-row">
+        <span class="flow-step-label">Step 3</span>
+        <span class="flow-section-title">Everything Gets Saved & Done Automatically</span>
+      </div>
+      <div class="flow-row">
+        <div class="flow-node">
+          <div class="flow-icon orange">📊</div>
+          <div class="flow-label">Google Sheet</div>
+          <div class="flow-sub">Lead saved with name, number, need</div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-node">
+          <div class="flow-icon">📅</div>
+          <div class="flow-label">Appointment Booked</div>
+          <div class="flow-sub">Calendar updated instantly</div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-node">
+          <div class="flow-icon blue">🔔</div>
+          <div class="flow-label">You Get Notified</div>
+          <div class="flow-sub">Only hot leads reach you</div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-node">
+          <div class="flow-icon green">✅</div>
+          <div class="flow-label">Job Done</div>
+          <div class="flow-sub">Zero effort from your team</div>
+        </div>
+      </div>
+
+      <!-- RESULTS BOTTOM -->
+      <div class="flow-divider"></div>
+      <div style="text-align:center;margin-bottom:24px">
+        <span class="stag" style="display:inline-block">What you get</span>
+        <div style="font-family:Syne,sans-serif;font-size:1rem;font-weight:700">Every single time, automatically</div>
+      </div>
+      <div class="flow-bottom">
+        <div class="flow-result">
+          <span class="flow-result-icon">📋</span>
+          <div class="flow-result-title">Lead Saved to Google Sheet</div>
+          <div class="flow-result-desc">Name, phone, business type, message — all recorded automatically. No manual data entry ever.</div>
+        </div>
+        <div class="flow-result">
+          <span class="flow-result-icon">💬</span>
+          <div class="flow-result-title">Client Gets Instant Reply</div>
+          <div class="flow-result-desc">AI sends a personalised message in under 30 seconds. Client thinks they're talking to a real person.</div>
+        </div>
+        <div class="flow-result">
+          <span class="flow-result-icon">📅</span>
+          <div class="flow-result-title">Appointment Confirmed</div>
+          <div class="flow-result-desc">Booking locked in, reminder sent, calendar updated — all without you touching your phone.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROCESS STEPS -->
+    <div class="process-row rv d2" style="margin-top:48px">
+      <div class="pstep">
+        <div class="pstep-num">01</div>
+        <div class="pstep-title">Customer Messages</div>
+        <div class="pstep-desc">Someone messages you on WhatsApp, Instagram, or your website at any hour of the day.</div>
+      </div>
+      <div class="pstep">
+        <div class="pstep-num">02</div>
+        <div class="pstep-title">AI Replies Instantly</div>
+        <div class="pstep-desc">Your AI agent reads, understands, and sends a personalised reply in under 30 seconds.</div>
+      </div>
+      <div class="pstep">
+        <div class="pstep-num">03</div>
+        <div class="pstep-title">Lead Saved to Sheet</div>
+        <div class="pstep-desc">All details — name, number, need, time — automatically saved to your Google Sheet live.</div>
+      </div>
+      <div class="pstep">
+        <div class="pstep-num">04</div>
+        <div class="pstep-title">Appointment Booked</div>
+        <div class="pstep-desc">AI books the slot, sends reminders, and you only hear from leads that are ready to buy.</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+<div class="divl"></div>
+<section id="why" class="sec">
+  <div class="wrap">
+    <div class="tc rv"><span class="stag">Why AUTOMATA AI</span><h2 class="stitle">Built for businesses that want to <span class="grad">grow faster</span></h2><p class="ssub">Every feature is engineered to replace manual work, increase revenue, and give your team superpowers.</p></div>
+    <div class="fg">
+      <div class="fc rv d1"><span class="fi">🕐</span><div class="fct">24/7 AI Support</div><div class="fcd">Never miss a customer again. Your AI agents work round the clock — no breaks, no sick days, no missed messages ever.</div></div>
+      <div class="fc rv d2"><span class="fi">🎯</span><div class="fct">Instant Lead Capture</div><div class="fcd">Qualify and respond to every lead within seconds — from Instagram DMs, WhatsApp, and your website simultaneously.</div></div>
+      <div class="fc rv d3"><span class="fi">⚙️</span><div class="fct">Full Automation</div><div class="fcd">From booking to follow-ups — entire workflows automated end-to-end without human input ever needed.</div></div>
+      <div class="fc rv d1"><span class="fi">🚀</span><div class="fct">Live in 48 Hours</div><div class="fcd">No long onboarding. No technical team required. Your custom AI agent is configured and live within 2 days.</div></div>
+      <div class="fc rv d2"><span class="fi">💰</span><div class="fct">Cut Costs by 50%+</div><div class="fcd">Replace expensive manual operations with intelligent AI. Most clients reduce costs by 30–60% in month one.</div></div>
+      <div class="fc rv d3"><span class="fi">📈</span><div class="fct">More Revenue</div><div class="fcd">Faster response = more conversions. Businesses using AUTOMATA AI see an average 40% increase in bookings.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<!-- ABOUT -->
+<div class="divl"></div>
+<section class="about-sec">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="rv">
+        <div class="about-avatar">HL</div>
+        <div class="about-name">Hun Lyngdoh</div>
+        <div class="about-title">Founder &amp; AI Automation Builder</div>
+        <p class="about-text">I build practical AI automation systems and modern business tools that help people save time and grow. AUTOMATA AI was created to make automation simple, accessible, and useful for businesses — without requiring large teams or expensive software.</p>
+        <p class="about-text" style="margin-bottom:28px">Based in Chennai. Building the future of business automation for restaurants, clinics, real estate, and beyond.</p>
+        <div class="about-links">
+          <a href="https://instagram.com/hunlyngdoh1" target="_blank" class="about-link">📸 Instagram</a>
+          <a href="https://wa.me/917673962811" target="_blank" class="about-link">💬 WhatsApp</a>
+          <a href="mailto:Hunlyyngdoh@gmail.com" class="about-link">📧 Email</a>
+          <a href="#" class="about-link">💼 LinkedIn</a>
+        </div>
+      </div>
+      <div class="about-visual rv d2">
+        <div style="font-family:Syne,sans-serif;font-size:.85rem;font-weight:700;margin-bottom:4px;color:var(--t2)">Currently Building</div>
+        <div class="about-stat-row">
+          <span class="about-stat-icon">🤖</span>
+          <div><div class="about-stat-val">5 AI Agents</div><div class="about-stat-lbl">Purpose-built for real businesses</div></div>
+        </div>
+        <div class="about-stat-row">
+          <span class="about-stat-icon">⚡</span>
+          <div><div class="about-stat-val">48 Hours</div><div class="about-stat-lbl">Average go-live time per client</div></div>
+        </div>
+        <div class="about-stat-row">
+          <span class="about-stat-icon">🇮🇳</span>
+          <div><div class="about-stat-val">Chennai, India</div><div class="about-stat-lbl">Serving businesses across India</div></div>
+        </div>
+        <div class="about-stat-row">
+          <span class="about-stat-icon">🎯</span>
+          <div><div class="about-stat-val">10 Slots / Month</div><div class="about-stat-lbl">Limited onboarding for quality delivery</div></div>
+        </div>
+        <div style="padding:16px 20px;background:rgba(124,58,237,0.08);border:1px solid rgba(124,58,237,0.25);border-radius:12px;font-size:.82rem;color:var(--t2);line-height:1.6;font-style:italic">
+          "I don't just sell automation — I build systems I'd use myself. Every client gets my direct attention."
+          <div style="margin-top:8px;font-weight:600;color:var(--t1);font-style:normal">— Hun Lyngdoh</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divl"></div>
+<section class="pricing-sec">
+  <div class="wrap">
+    <div class="tc rv">
+      <span class="stag">Simple Pricing</span>
+      <h2 class="stitle">Transparent plans. <span class="grad">No hidden fees.</span></h2>
+      <p class="ssub">Start small and scale up. Every plan includes a free strategy call and full setup support.</p>
+    </div>
+    <div class="pricing-grid">
+      <div class="pricing-card rv d1">
+        <div class="pricing-name">Starter Plan</div>
+        <div class="pricing-price">₹4,999</div>
+        <div class="pricing-period">one-time setup</div>
+        <ul class="pricing-features">
+          <li>AI Automation Setup</li>
+          <li>Custom Landing Page</li>
+          <li>Dashboard Access</li>
+          <li>Basic Analytics</li>
+          <li>Email Support</li>
+          <li>1 AI Agent</li>
+        </ul>
+        <button class="bp" style="width:100%;justify-content:center" onclick="show('home');goTo('#book-sec')">Get Started →</button>
+      </div>
+      <div class="pricing-card featured rv d2">
+        <div class="pricing-badge">Most Popular</div>
+        <div class="pricing-name">Growth Plan</div>
+        <div class="pricing-price">₹12,999</div>
+        <div class="pricing-period">one-time setup</div>
+        <ul class="pricing-features">
+          <li>Everything in Starter</li>
+          <li>5 AI Agents</li>
+          <li>AI Workflow Automation</li>
+          <li>WhatsApp Integration</li>
+          <li>Priority Support</li>
+          <li>Premium Dashboard</li>
+          <li>Advanced Analytics</li>
+        </ul>
+        <button class="bp" style="width:100%;justify-content:center" onclick="show('home');goTo('#book-sec')">Get Started →</button>
+      </div>
+    </div>
+    <p class="rv" style="text-align:center;margin-top:24px;font-size:.82rem;color:var(--t3)">Not sure which plan? <button onclick="show('home');goTo('#book-sec')" style="background:none;border:none;color:var(--acc2);font-weight:600;cursor:pointer;font-family:Inter,sans-serif;font-size:.82rem">Book a free call and we'll recommend the right one.</button></p>
+  </div>
+</section>
+
+<div class="divl"></div>
+<section id="agents-sec" class="sec">
+  <div class="wrap">
+    <div class="tc rv"><span class="stag">Our AI Agents</span><h2 class="stitle">Five agents. <span class="grad">Infinite possibilities.</span></h2><p class="ssub">Each agent is purpose-built, trained on your data, and ready to work from day one.</p></div>
+    <div class="ag">
+      <button class="ac rv d1" onclick="show('agents');gotoAgent('a-sales')"><span class="aci">💼</span><div class="acn">Sales Agent</div><div class="acd">Generates leads and converts prospects automatically.</div><div class="lma">Explore →</div></button>
+      <button class="ac rv d2" onclick="show('agents');gotoAgent('a-support')"><span class="aci">🛎️</span><div class="acn">Customer Support</div><div class="acd">24/7 instant support that resolves issues on its own.</div><div class="lma">Explore →</div></button>
+      <button class="ac rv d3" onclick="show('agents');gotoAgent('a-booking')"><span class="aci">📅</span><div class="acn">Appointment Booking</div><div class="acd">Books, reschedules, and sends smart reminders.</div><div class="lma">Explore →</div></button>
+      <button class="ac rv d4" onclick="show('agents');gotoAgent('a-realestate')"><span class="aci">🏠</span><div class="acn">Real Estate Agent</div><div class="acd">Handles property inquiries and books viewings.</div><div class="lma">Explore →</div></button>
+      <button class="ac rv d5" onclick="show('agents');gotoAgent('a-medical')"><span class="aci">🏥</span><div class="acn">Medical Receptionist</div><div class="acd">Books patients and collects intake info 24/7.</div><div class="lma">Explore →</div></button>
+    </div>
+    <div style="text-align:center;margin-top:40px" class="rv"><button class="bp" onclick="show('agents')">View All 5 Agents In Detail ⚡</button></div>
+  </div>
+</section>
+
+<div class="hw-bg">
+<section class="sec">
+  <div class="wrap tc">
+    <div class="rv"><span class="stag">How It Works</span><h2 class="stitle">From zero to live AI in <span class="grad">48 hours</span></h2><p class="ssub">A simple four-step process to get your business running on autopilot.</p></div>
+    <div class="tl">
+      <div class="ts rv d1"><div class="tn">🔍</div><div class="tsl">Step 01</div><div class="tst">Business Analysis</div><div class="tsd">We audit your workflows and find the highest-ROI automation opportunities.</div></div>
+      <div class="ts rv d2"><div class="tn">⚙️</div><div class="tsl">Step 02</div><div class="tst">Agent Configuration</div><div class="tsd">Your agent is trained on your products, FAQs, pricing, and brand voice.</div></div>
+      <div class="ts rv d3"><div class="tn">🚀</div><div class="tsl">Step 03</div><div class="tst">Go Live</div><div class="tsd">Deployed across WhatsApp, Instagram, and your website in 48 hours.</div></div>
+      <div class="ts rv d4"><div class="tn">📈</div><div class="tsl">Step 04</div><div class="tst">Watch It Grow</div><div class="tsd">Revenue climbs as AI handles leads, bookings, and support 24/7.</div></div>
+    </div>
+  </div>
+</section>
+</div>
+
+<section id="book-sec" class="book-sec">
+  <div class="book-wrap">
+    <div class="tc rv"><span class="stag">Book a Strategy Call</span><h2 class="stitle">Let's Build Your <span class="grad">AI System</span></h2><p class="ssub">Pick a date and time. We'll show you exactly what AI can automate in your business — free, zero commitment.</p></div>
+    <div class="book-grid">
+      <div class="book-info rv">
+        <h3>What happens on the call?</h3>
+        <p>A 30-minute strategy session where we map out your automation plan and show you a live demo built for your business.</p>
+        <div class="bperks">
+          <div class="bperk"><div class="bperk-ico">⏱️</div><div class="bperk-text"><strong>30 Minutes Free</strong><span>Strategy session, no strings attached</span></div></div>
+          <div class="bperk"><div class="bperk-ico">🤖</div><div class="bperk-text"><strong>Live AI Demo</strong><span>See a real agent built for your business</span></div></div>
+          <div class="bperk"><div class="bperk-ico">📊</div><div class="bperk-text"><strong>Custom Roadmap</strong><span>Leave with a clear automation action plan</span></div></div>
+          <div class="bperk"><div class="bperk-ico">💰</div><div class="bperk-text"><strong>Clear Pricing</strong><span>Transparent costs, no hidden fees ever</span></div></div>
+        </div>
+        <div style="margin-top:24px;font-size:.73rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--t3);margin-bottom:12px">Or reach us directly</div>
+        <div class="blinks">
+          <a href="https://wa.me/917673962811?text=Hi%20AUTOMATA%20AI!%20I%20want%20to%20book%20a%20strategy%20call." target="_blank" class="blink"><span>💬</span><span>WhatsApp: +91 76739 62811</span></a>
+          <a href="mailto:Hunlyyngdoh@gmail.com" class="blink"><span>📧</span><span>Hunlyyngdoh@gmail.com</span></a>
+          <a href="tel:+917673962811" class="blink"><span>📞</span><span>Call: +91 76739 62811</span></a>
+        </div>
+      </div>
+      <div class="book-form rv d2" id="bookForm">
+        <div id="formInner">
+          <div class="form-title">Schedule Your Call</div>
+          <div class="form-sub">Pick a date and time slot below</div>
+          <div class="cal-header">
+            <button class="cal-nav" onclick="prevMonth()">&#8249;</button>
+            <div class="cal-month" id="calLabel"></div>
+            <button class="cal-nav" onclick="nextMonth()">&#8250;</button>
+          </div>
+          <div class="cal-dh-row"><div class="cal-dh">SUN</div><div class="cal-dh">MON</div><div class="cal-dh">TUE</div><div class="cal-dh">WED</div><div class="cal-dh">THU</div><div class="cal-dh">FRI</div><div class="cal-dh">SAT</div></div>
+          <div class="cal-grid" id="calGrid"></div>
+          <div class="time-lbl">Select Time (IST)</div>
+          <div class="tslots">
+            <div class="tslot" onclick="selTime(this)">9:00 AM</div><div class="tslot" onclick="selTime(this)">10:00 AM</div><div class="tslot" onclick="selTime(this)">11:00 AM</div>
+            <div class="tslot" onclick="selTime(this)">12:00 PM</div><div class="tslot" onclick="selTime(this)">2:00 PM</div><div class="tslot" onclick="selTime(this)">3:00 PM</div>
+            <div class="tslot" onclick="selTime(this)">4:00 PM</div><div class="tslot" onclick="selTime(this)">5:00 PM</div><div class="tslot" onclick="selTime(this)">6:00 PM</div>
+          </div>
+          <div class="ffields">
+            <input class="finput" type="text" id="fname" placeholder="Your Full Name" />
+            <input class="finput" type="tel" id="fphone" placeholder="Phone / WhatsApp Number" />
+            <input class="finput" type="text" id="fbiz" placeholder="Your Business Type (Restaurant, Clinic...)" />
+          </div>
+          <button class="bsubmit" onclick="submitBook()">Confirm Booking via WhatsApp &#8594;</button>
+        </div>
+        <div class="bsuccess" id="bsuccess">
+          <div style="font-size:2.5rem;margin-bottom:14px">✅</div>
+          <h4>Booking Sent to WhatsApp!</h4>
+          <p>Your booking details have been sent directly to Hun on WhatsApp. He'll confirm your slot within a few hours.</p>
+          <a href="https://wa.me/917673962811" target="_blank" class="bp" style="margin-top:20px;display:inline-flex">💬 Open WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<div class="divl"></div>
+<section class="faq-sec">
+  <div class="wrap">
+    <div class="tc rv">
+      <span class="stag">FAQ</span>
+      <h2 class="stitle">Questions we <span class="grad">always get asked</span></h2>
+      <p class="ssub">Everything you need to know before booking your free strategy call.</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item rv d1" onclick="toggleFaq(this)">
+        <div class="faq-q">How fast can setup be completed?<span class="faq-icon">+</span></div>
+        <div class="faq-a"><div class="faq-a-text">Usually within 3–7 days from our first strategy call. We move fast and don't leave you waiting. Most clients are live within a week.</div></div>
+      </div>
+      <div class="faq-item rv d2" onclick="toggleFaq(this)">
+        <div class="faq-q">Do I need any technical knowledge?<span class="faq-icon">+</span></div>
+        <div class="faq-a"><div class="faq-a-text">None at all. Everything is designed to be completely simple. You don't touch any code — we handle the full setup, testing, and launch for you.</div></div>
+      </div>
+      <div class="faq-item rv d3" onclick="toggleFaq(this)">
+        <div class="faq-q">Can the AI answer customers automatically?<span class="faq-icon">+</span></div>
+        <div class="faq-a"><div class="faq-a-text">Yes — depending on the workflow configuration. Your AI agent can reply to WhatsApp and Instagram messages, answer FAQs, qualify leads, and book appointments all on its own.</div></div>
+      </div>
+      <div class="faq-item rv d4" onclick="toggleFaq(this)">
+        <div class="faq-q">Can I customise the dashboard and agent?<span class="faq-icon">+</span></div>
+        <div class="faq-a"><div class="faq-a-text">Yes. The dashboard and AI agents are built specifically for your business — your products, your tone of voice, your workflows. Nothing is generic.</div></div>
+      </div>
+      <div class="faq-item rv d5" onclick="toggleFaq(this)">
+        <div class="faq-q">Is support included with every plan?<span class="faq-icon">+</span></div>
+        <div class="faq-a"><div class="faq-a-text">Yes. Every plan includes support. Starter plan gets email support and Growth plan gets priority support with faster response times and direct WhatsApp access.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divl"></div>
+<section class="sec">
+  <div class="wrap">
+    <div class="ctabox rv">
+      <div class="ctaglow"></div>
+      <span class="stag" style="display:block;margin-bottom:12px">Ready to start?</span>
+      <h2 class="stitle">Transform Your Business<br><span class="grad">With AI Today</span></h2>
+      <p class="ssub" style="margin:0 auto 32px">Join 500+ businesses running on AUTOMATA AI. Book a free strategy call and see results for yourself.</p>
+      <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+        <button class="bp" onclick="goTo('#book-sec')">📅 Book a Free Call</button>
+        <a href="https://wa.me/917673962811" target="_blank" class="bs">💬 WhatsApp Us Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="ftin">
+    <div class="fttop">
+      <div class="ftb">
+        <button class="nlogo" onclick="show('home')" style="display:flex;align-items:center;gap:10px;margin-bottom:4px">
+  <svg width="28" height="28" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="8" fill="url(#lg2)"/><circle cx="16" cy="16" r="5" stroke="white" stroke-width="1.5" fill="none"/><circle cx="16" cy="16" r="2" fill="white"/><line x1="16" y1="4" x2="16" y2="10" stroke="white" stroke-width="1.5" stroke-linecap="round"/><line x1="16" y1="22" x2="16" y2="28" stroke="white" stroke-width="1.5" stroke-linecap="round"/><line x1="4" y1="16" x2="10" y2="16" stroke="white" stroke-width="1.5" stroke-linecap="round"/><line x1="22" y1="16" x2="28" y2="16" stroke="white" stroke-width="1.5" stroke-linecap="round"/><path d="M16 13 L17.5 15.5 L16 18 L14.5 15.5 Z" fill="#a855f7" opacity="0.8"/><defs><linearGradient id="lg2" x1="0" y1="0" x2="32" y2="32"><stop offset="0%" stop-color="#3b1fa8"/><stop offset="100%" stop-color="#1d4ed8"/></linearGradient></defs></svg>
+  <span>AUTOMATA AI</span>
+</button>
+        <p>Intelligent automation for forward-thinking businesses across India. Built in Chennai.</p>
+        <div class="soc">
+          <a href="https://wa.me/917673962811" target="_blank" class="sb" title="WhatsApp">💬</a>
+          <a href="https://instagram.com/hunlyngdoh1" target="_blank" class="sb" title="Instagram">📸</a>
+          <a href="mailto:Hunlyyngdoh@gmail.com" class="sb" title="Email">📧</a>
+          <a href="tel:+917673962811" class="sb" title="Call">📞</a>
+        </div>
+      </div>
+      <div class="fcol"><h4>Pages</h4><ul><li><button onclick="show('home')">Home</button></li><li><button onclick="show('agents')">AI Agents</button></li><li><button onclick="goTo('#book-sec')">Book a Call</button></li></ul></div>
+      <div class="fcol"><h4>Services</h4><ul><li><a href="#">WhatsApp Automation</a></li><li><a href="#">Instagram Automation</a></li><li><a href="#">Appointment Booking</a></li><li><a href="#">Custom AI Agents</a></li></ul></div>
+      <div class="fcol"><h4>Contact</h4><ul><li><a href="https://wa.me/917673962811" target="_blank">+91 76739 62811</a></li><li><a href="mailto:Hunlyyngdoh@gmail.com">Hunlyyngdoh@gmail.com</a></li><li><a href="#">Privacy Policy</a></li></ul></div>
+    </div>
+    <div class="ftbot"><div>© 2025 AUTOMATA AI. All rights reserved.</div><div style="display:flex;align-items:center;gap:7px"><span class="dot-live"></span>All systems operational</div></div>
+  </div>
+</footer>
+</div>
+
+<!-- AGENTS PAGE -->
+<div id="page-agents" class="page">
+<section class="aph">
+  <div class="aph-bg"></div>
+  <div class="htag rv" style="display:inline-flex;margin-bottom:20px"><span class="dot-live"></span>5 AI Agents Ready</div>
+  <h1 class="apt rv d1">Meet Your New<br><span class="grad">AI Workforce</span></h1>
+  <p class="aps rv d2">Five purpose-built AI agents, each mastering a specific business function. Working 24/7 without breaks or holidays.</p>
+  <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap" class="rv d3">
+    <button class="bp" onclick="show('home');goTo('#book-sec')">📅 Book a Free Call</button>
+    <button class="bs" onclick="gotoAgent('a-sales')">Explore Agents ↓</button>
+  </div>
+  <div class="sbb rv d4">
+    <div class="sbitem"><div class="sbn"><span data-t="10000">0</span>+</div><div class="sbl">Tasks Automated</div></div>
+    <div class="sbitem"><div class="sbn"><span data-t="500">0</span>+</div><div class="sbl">Businesses Powered</div></div>
+    <div class="sbitem"><div class="sbn"><span data-t="98">0</span>%</div><div class="sbl">Satisfaction Rate</div></div>
+    <div class="sbitem"><div class="sbn">24/7</div><div class="sbl">Always Available</div></div>
+    <div class="sbitem"><div class="sbn">48h</div><div class="sbl">Go-Live Time</div></div>
+  </div>
+</section>
+
+<div id="a-sales" class="afs"><div class="afin">
+  <div>
+    <div class="abr rv"><div class="aico" style="background:rgba(124,58,237,.14);border:1px solid rgba(124,58,237,.3)">💼</div><div><div class="anum">Agent 01</div><div class="asub-l" style="color:var(--acc2)">Sales Automation</div></div></div>
+    <h2 class="aft rv">Sales Agent</h2>
+    <p class="afd rv">Your always-on revenue machine. Qualifies every inbound lead, conducts intelligent follow-up conversations, recommends products, and books meetings into your calendar — while you focus on closing.</p>
+    <div class="afl rv"><div class="afr"><div class="ck">✓</div><span>Automated lead qualification via multi-turn conversations</span></div><div class="afr"><div class="ck">✓</div><span>Personalised follow-up sequences that actually convert</span></div><div class="afr"><div class="ck">✓</div><span>Product recommendation based on customer profile</span></div><div class="afr"><div class="ck">✓</div><span>Appointment booking directly into your calendar</span></div><div class="afr"><div class="ck">✓</div><span>Works on WhatsApp, Instagram DMs, and website chat</span></div></div>
+    <div class="ipil rv"><span class="ipl">E-Commerce</span><span class="ipl">SaaS</span><span class="ipl">Hospitality</span><span class="ipl">Retail</span></div>
+    <button class="bp rv" onclick="show('home');goTo('#book-sec')">Deploy Sales Agent →</button>
+  </div>
+  <div class="avc rv d2"><span class="avib">💼</span><ul class="atll"><li><span class="tdot"></span>Qualify 200+ leads per day automatically</li><li><span class="tdot"></span>Respond to leads in under 60 seconds</li><li><span class="tdot"></span>Book discovery calls 24/7</li><li><span class="tdot"></span>Push qualified leads to your CRM</li></ul><div class="cdemo"><h5>Example Conversation</h5><div class="msg mu">Hi, interested in your services</div><div class="msg ma">Hi! What type of business do you run? I'll find the best solution 👋</div><div class="msg mu">I own a restaurant in Chennai</div><div class="msg ma">We've helped 40+ restaurants automate bookings. Want a quick demo call? I can book it now 📅</div></div></div>
+</div></div>
+
+<div id="a-support" class="afs"><div class="afin">
+  <div>
+    <div class="abr rv"><div class="aico" style="background:rgba(37,99,235,.14);border:1px solid rgba(37,99,235,.3)">🛎️</div><div><div class="anum">Agent 02</div><div class="asub-l" style="color:#93c5fd">Customer Support</div></div></div>
+    <h2 class="aft rv">Customer Support Agent</h2>
+    <p class="afd rv">Enterprise-grade customer support at a fraction of the cost. Answers FAQs, resolves issues instantly, and intelligently escalates complex cases to your human team with full conversation context.</p>
+    <div class="afl rv"><div class="afr"><div class="ck" style="border-color:rgba(37,99,235,.3)">✓</div><span>Instant answers from your custom knowledge base</span></div><div class="afr"><div class="ck" style="border-color:rgba(37,99,235,.3)">✓</div><span>Resolves order issues, refunds, and complaints</span></div><div class="afr"><div class="ck" style="border-color:rgba(37,99,235,.3)">✓</div><span>Smart escalation with full conversation handover</span></div><div class="afr"><div class="ck" style="border-color:rgba(37,99,235,.3)">✓</div><span>Sentiment detection — flags unhappy customers instantly</span></div><div class="afr"><div class="ck" style="border-color:rgba(37,99,235,.3)">✓</div><span>Resolves 80% of issues without any human help</span></div></div>
+    <div class="ipil rv"><span class="ipl">E-Commerce</span><span class="ipl">Food &amp; Bev</span><span class="ipl">Travel</span><span class="ipl">Any Business</span></div>
+    <button class="bp rv" style="background:linear-gradient(135deg,#2563eb,#06b6d4)" onclick="show('home');goTo('#book-sec')">Deploy Support Agent →</button>
+  </div>
+  <div class="avc rv d2"><span class="avib">🛎️</span><ul class="atll"><li><span class="tdot" style="background:#60a5fa"></span>Handle 1000+ tickets per day automatically</li><li><span class="tdot" style="background:#60a5fa"></span>Respond in under 30 seconds, always</li><li><span class="tdot" style="background:#60a5fa"></span>Detect frustration &amp; escalate in real-time</li><li><span class="tdot" style="background:#60a5fa"></span>Collect CSAT feedback automatically</li></ul><div class="cdemo"><h5>Example Conversation</h5><div class="msg mu">My order hasn't arrived! It's been 5 days!</div><div class="msg ma">So sorry! Checking right now 🔍 Share your order number?</div><div class="msg mu">ORD-2847</div><div class="msg ma">Found it — out for delivery today, arriving by 6PM ✅</div></div></div>
+</div></div>
+
+<div id="a-booking" class="afs"><div class="afin">
+  <div>
+    <div class="abr rv"><div class="aico" style="background:rgba(6,182,212,.14);border:1px solid rgba(6,182,212,.3)">📅</div><div><div class="anum">Agent 03</div><div class="asub-l" style="color:var(--acc3)">Smart Scheduling</div></div></div>
+    <h2 class="aft rv">Appointment Booking Agent</h2>
+    <p class="afd rv">Eliminate no-shows and scheduling chaos forever. Takes bookings at 2AM, sends automated WhatsApp reminders, handles reschedules politely, and keeps your calendar perfectly organised — zero effort from you.</p>
+    <div class="afl rv"><div class="afr"><div class="ck" style="border-color:rgba(6,182,212,.3)">✓</div><span>Book appointments 24/7 via chat, DM, or website</span></div><div class="afr"><div class="ck" style="border-color:rgba(6,182,212,.3)">✓</div><span>Automated WhatsApp reminders (24h, 2h, 30min before)</span></div><div class="afr"><div class="ck" style="border-color:rgba(6,182,212,.3)">✓</div><span>Seamless reschedule &amp; cancellation handling</span></div><div class="afr"><div class="ck" style="border-color:rgba(6,182,212,.3)">✓</div><span>Reduces no-shows by up to 70%</span></div></div>
+    <div class="ipil rv"><span class="ipl">Salons</span><span class="ipl">Clinics</span><span class="ipl">Restaurants</span><span class="ipl">Fitness</span></div>
+    <button class="bp rv" style="background:linear-gradient(135deg,#06b6d4,#2563eb)" onclick="show('home');goTo('#book-sec')">Deploy Booking Agent →</button>
+  </div>
+  <div class="avc rv d2"><span class="avib">📅</span><ul class="atll"><li><span class="tdot" style="background:var(--acc3)"></span>Accept bookings around the clock</li><li><span class="tdot" style="background:var(--acc3)"></span>Send smart reminders at right intervals</li><li><span class="tdot" style="background:var(--acc3)"></span>Handle reschedules without human effort</li><li><span class="tdot" style="background:var(--acc3)"></span>Collect pre-appointment information</li></ul><div class="cdemo"><h5>Example Conversation</h5><div class="msg mu">Can I book a haircut for Saturday?</div><div class="msg ma">Of course! 💇 I have 10AM, 1PM, 3PM available. Which works?</div><div class="msg mu">1PM please</div><div class="msg ma">Confirmed Saturday 1PM! Reminding you Friday evening and 1hr before ✅</div></div></div>
+</div></div>
+
+<div id="a-realestate" class="afs"><div class="afin">
+  <div>
+    <div class="abr rv"><div class="aico" style="background:rgba(245,158,11,.14);border:1px solid rgba(245,158,11,.3)">🏠</div><div><div class="anum">Agent 04</div><div class="asub-l" style="color:#fbbf24">Real Estate</div></div></div>
+    <h2 class="aft rv">Real Estate Agent</h2>
+    <p class="afd rv">Never miss a hot property lead again. Responds instantly, qualifies buyer intent and budget, recommends matching listings, and books viewings automatically — converting more leads into actual sales.</p>
+    <div class="afl rv"><div class="afr"><div class="ck" style="border-color:rgba(245,158,11,.3)">✓</div><span>Instant response to property inquiries 24/7</span></div><div class="afr"><div class="ck" style="border-color:rgba(245,158,11,.3)">✓</div><span>Budget and preference qualification conversations</span></div><div class="afr"><div class="ck" style="border-color:rgba(245,158,11,.3)">✓</div><span>Smart property matching based on buyer criteria</span></div><div class="afr"><div class="ck" style="border-color:rgba(245,158,11,.3)">✓</div><span>Viewing appointment booking and reminders</span></div></div>
+    <div class="ipil rv"><span class="ipl">Residential</span><span class="ipl">Commercial</span><span class="ipl">Rentals</span></div>
+    <button class="bp rv" style="background:linear-gradient(135deg,#d97706,#f59e0b)" onclick="show('home');goTo('#book-sec')">Deploy Real Estate Agent →</button>
+  </div>
+  <div class="avc rv d2"><span class="avib">🏠</span><ul class="atll"><li><span class="tdot" style="background:#fbbf24"></span>Respond to inquiries in under 30 seconds</li><li><span class="tdot" style="background:#fbbf24"></span>Qualify buyer budget and preferences</li><li><span class="tdot" style="background:#fbbf24"></span>Send property photos and details automatically</li><li><span class="tdot" style="background:#fbbf24"></span>Book viewings instantly</li></ul><div class="cdemo"><h5>Example Conversation</h5><div class="msg mu">Saw your 3BHK in Anna Nagar. Available?</div><div class="msg ma">Yes it's available! 🏠 Buying or renting, and your budget?</div><div class="msg mu">Buying. Around 85 lakhs</div><div class="msg ma">I have 3 matching properties! Booking site visit this weekend? Sending photos now 📸</div></div></div>
+</div></div>
+
+<div id="a-medical" class="afs"><div class="afin">
+  <div>
+    <div class="abr rv"><div class="aico" style="background:rgba(16,185,129,.14);border:1px solid rgba(16,185,129,.3)">🏥</div><div><div class="anum">Agent 05</div><div class="asub-l" style="color:#34d399">Healthcare</div></div></div>
+    <h2 class="aft rv">Medical Receptionist Agent</h2>
+    <p class="afd rv">A compassionate virtual medical receptionist available round the clock. Books patient appointments, answers FAQs, sends reminders, collects intake information, and frees your front desk entirely.</p>
+    <div class="afl rv"><div class="afr"><div class="ck" style="border-color:rgba(16,185,129,.3)">✓</div><span>Patient appointment booking 24/7 via WhatsApp</span></div><div class="afr"><div class="ck" style="border-color:rgba(16,185,129,.3)">✓</div><span>Automated reminders to dramatically reduce no-shows</span></div><div class="afr"><div class="ck" style="border-color:rgba(16,185,129,.3)">✓</div><span>Pre-appointment intake form collection</span></div><div class="afr"><div class="ck" style="border-color:rgba(16,185,129,.3)">✓</div><span>Answers FAQs: timings, fees, doctor availability</span></div></div>
+    <div class="ipil rv"><span class="ipl">General Practice</span><span class="ipl">Dental</span><span class="ipl">Dermatology</span><span class="ipl">Physio</span></div>
+    <button class="bp rv" style="background:linear-gradient(135deg,#059669,#06b6d4)" onclick="show('home');goTo('#book-sec')">Deploy Medical Agent →</button>
+  </div>
+  <div class="avc rv d2"><span class="avib">🏥</span><ul class="atll"><li><span class="tdot" style="background:#34d399"></span>Book appointments outside clinic hours</li><li><span class="tdot" style="background:#34d399"></span>Send reminders 24h and 2h before visit</li><li><span class="tdot" style="background:#34d399"></span>Collect symptoms and reason for visit</li><li><span class="tdot" style="background:#34d399"></span>Manage cancellations and rescheduling</li></ul><div class="cdemo"><h5>Example Conversation</h5><div class="msg mu">Is Dr. Priya available tomorrow?</div><div class="msg ma">Hi! She has 10AM and 4:30PM. Which works? 🩺</div><div class="msg mu">10AM. I'm Ravi</div><div class="msg ma">Done Ravi! Dr. Priya tomorrow 10AM. Reminder tonight ✅</div></div></div>
+</div></div>
+
+<div class="tbg"><section class="sec"><div class="wrap">
+  <div class="tc rv"><span class="stag">Success Stories</span><h2 class="stitle">Businesses scaling with <span class="grad">AUTOMATA AI</span></h2></div>
+  <div class="tgrid">
+    <div class="tcard rv d1"><div class="stars">★★★★★</div><div class="ttx">"No-shows dropped 60% in month one. The Booking Agent handles everything — even at midnight. I don't touch the calendar anymore."</div><div class="tath"><div class="tav">AR</div><div><div class="tan">Arjun Reddy</div><div class="tar">Restaurant Owner, Chennai</div></div></div></div>
+    <div class="tcard rv d2"><div class="stars">★★★★★</div><div class="ttx">"The Sales Agent qualifies every Instagram lead instantly. Before we'd reply hours later. Now seconds — conversion rate doubled."</div><div class="tath"><div class="tav">PS</div><div><div class="tan">Priya Sharma</div><div class="tar">E-Commerce, Bangalore</div></div></div></div>
+    <div class="tcard rv d3"><div class="stars">★★★★★</div><div class="ttx">"The Medical Receptionist books 80% of our appointments automatically. Staff focus entirely on patient care now."</div><div class="tath"><div class="tav">DK</div><div><div class="tan">Dr. Kavitha</div><div class="tar">Dermatology Clinic, Hyderabad</div></div></div></div>
+    <div class="tcard rv d1"><div class="stars">★★★★★</div><div class="ttx">"Live in 36 hours. Support Agent handles 200+ queries a day. Customer satisfaction jumped from 72% to 94%."</div><div class="tath"><div class="tav">RN</div><div><div class="tan">Rahul Nair</div><div class="tar">D2C Brand, Mumbai</div></div></div></div>
+    <div class="tcard rv d2"><div class="stars">★★★★★</div><div class="ttx">"Real Estate Agent responds in under a minute. Viewing bookings went up 3x in 6 weeks. Never missed a lead since."</div><div class="tath"><div class="tav">VM</div><div><div class="tan">Vikram Mehta</div><div class="tar">Property Developer, Pune</div></div></div></div>
+    <div class="tcard rv d3"><div class="stars">★★★★★</div><div class="ttx">"Best investment for my salon. Runs 24/7, clients love it, zero phone calls now. Paid for itself in the first week."</div><div class="tath"><div class="tav">LS</div><div><div class="tan">Lakshmi S.</div><div class="tar">Salon Owner, Coimbatore</div></div></div></div>
+  </div>
+</div></section></div>
+
+<section class="sec"><div class="wrap"><div class="ctabox rv"><div class="ctaglow"></div>
+  <span class="stag" style="display:block;margin-bottom:12px">Let's build your AI</span>
+  <h2 class="stitle">Ready To Deploy<br><span class="grad">Your AI Agent?</span></h2>
+  <p class="ssub" style="margin:0 auto 32px">Book a free 30-min call. We build your AI demo and show exactly how it works for your business.</p>
+  <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+    <button class="bp" onclick="show('home');goTo('#book-sec')">📅 Book a Free Call</button>
+    <button class="bs" onclick="show('home')">← Back to Home</button>
+  </div>
+</div></div></section>
+
+<footer><div class="ftin">
+  <div class="fttop">
+    <div class="ftb"><button class="nlogo" onclick="show('home')" style="display:inline-block;margin-bottom:4px">AUTOMATA AI</button><p>Intelligent automation for forward-thinking businesses across India. Built in Chennai.</p><div class="soc"><a href="https://wa.me/917673962811" target="_blank" class="sb">💬</a><a href="mailto:Hunlyyngdoh@gmail.com" class="sb">📧</a><a href="tel:+917673962811" class="sb">📞</a></div></div>
+    <div class="fcol"><h4>AI Agents</h4><ul><li><button onclick="gotoAgent('a-sales')">Sales Agent</button></li><li><button onclick="gotoAgent('a-support')">Support Agent</button></li><li><button onclick="gotoAgent('a-booking')">Booking Agent</button></li><li><button onclick="gotoAgent('a-realestate')">Real Estate Agent</button></li><li><button onclick="gotoAgent('a-medical')">Medical Agent</button></li></ul></div>
+    <div class="fcol"><h4>Services</h4><ul><li><a href="#">WhatsApp Automation</a></li><li><a href="#">Instagram Automation</a></li><li><a href="#">Appointment Booking</a></li><li><a href="#">Custom AI Agents</a></li></ul></div>
+    <div class="fcol"><h4>Contact</h4><ul><li><a href="https://wa.me/917673962811" target="_blank">+91 76739 62811</a></li><li><a href="mailto:Hunlyyngdoh@gmail.com">Hunlyyngdoh@gmail.com</a></li><li><a href="#">Privacy Policy</a></li></ul></div>
+  </div>
+  <div class="ftbot"><div>© 2025 AUTOMATA AI. All rights reserved.</div><div style="display:flex;align-items:center;gap:7px"><span class="dot-live"></span>All systems operational</div></div>
+</div></footer>
+</div>
+
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/917673962811?text=Hi%20AUTOMATA%20AI!%20I%20want%20to%20automate%20my%20business." target="_blank"
+  style="position:fixed;bottom:96px;right:24px;z-index:201;width:52px;height:52px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,0.5);transition:transform .2s;text-decoration:none;font-size:1.4rem"
+  onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'"
+  title="Chat on WhatsApp">💬</a>
+
+<!-- CHAT WIDGET -->
+<div class="chat-w">
+  <div class="chat-pop" id="chatPop">
+    <div class="chat-hdr"><div class="chat-hl"><div class="chat-av">AI</div><div><div class="chat-name">AUTOMATA AI</div><div class="chat-st">Online now</div></div></div><button class="chat-cl" onclick="toggleChat()">✕</button></div>
+    <div class="chat-body"><div class="chat-bbl">👋 Hi there! Ready to automate your business?</div><div class="chat-bbl">Book a free call or message us on WhatsApp right now.</div></div>
+    <div class="chat-acts">
+      <a href="https://wa.me/917673962811?text=Hi%20AUTOMATA%20AI!%20I'm%20interested%20in%20automating%20my%20business." target="_blank" class="chat-act ca-wa">💬 Chat on WhatsApp</a>
+      <a href="https://instagram.com/hunlyyngdoh" target="_blank" class="chat-act" style="background:linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);color:#fff;display:block;text-align:center;text-decoration:none;padding:10px 14px;border-radius:8px;font-size:.81rem;font-weight:600">📸 DM on Instagram</a>
+<a href="mailto:Hunlyyngdoh@gmail.com" class="chat-act ca-em">📧 Send an Email</a>
+    </div>
+  </div>
+  <button class="chat-btn" onclick="toggleChat()">💬</button>
+</div>
+
+<script>
+function show(n){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById('page-'+n).classList.add('active');window.scrollTo({top:0,behavior:'smooth'});setTimeout(()=>{initReveal();initCounters();},80);}
+function goTo(id){setTimeout(()=>{const el=document.querySelector(id);if(el)el.scrollIntoView({behavior:'smooth',block:'start'});},120);}
+function gotoAgent(id){show('agents');setTimeout(()=>{const el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'smooth',block:'start'});},200);}
+window.addEventListener('load',()=>setTimeout(()=>document.getElementById('ldr').classList.add('gone'),1500));
+window.addEventListener('scroll',()=>document.getElementById('nav').classList.toggle('sc',window.scrollY>40));
+function togMob(){const m=document.getElementById('mob'),h=document.getElementById('hbg'),open=m.classList.toggle('open'),sp=h.querySelectorAll('span');if(open){sp[0].style.cssText='transform:rotate(45deg) translate(5px,5px)';sp[1].style.cssText='opacity:0';sp[2].style.cssText='transform:rotate(-45deg) translate(5px,-5px)';}else sp.forEach(s=>s.style.cssText='');}
+function closeMob(){document.getElementById('mob').classList.remove('open');document.getElementById('hbg').querySelectorAll('span').forEach(s=>s.style.cssText='');}
+function toggleChat(){document.getElementById('chatPop').classList.toggle('open');}
+setTimeout(()=>document.getElementById('chatPop').classList.add('open'),3500);
+
+// ── 3D BACKGROUND ─────────────────────────────
+(function(){
+  const c=document.getElementById('bg3d');
+  const ctx=c.getContext('2d');
+  let W,H,t=0;
+  function resize(){W=c.width=innerWidth;H=c.height=innerHeight;}
+  resize();window.addEventListener('resize',resize);
+
+  // Grid points for 3D wave effect
+  const COLS=28,ROWS=18;
+  let pts=[];
+
+  function buildGrid(){
+    pts=[];
+    for(let r=0;r<=ROWS;r++){
+      for(let c2=0;c2<=COLS;c2++){
+        pts.push({gx:c2/COLS,gy:r/ROWS});
+      }
+    }
+  }
+  buildGrid();
+
+  function project(gx,gy,waveZ){
+    // perspective 3D projection
+    const cx=W*0.5,cy=H*0.42;
+    const fov=420;
+    const x3=(gx-0.5)*W*1.4;
+    const y3=(gy-0.5)*H*1.1;
+    const z3=waveZ-300;
+    const scale=fov/(fov-z3);
+    return{x:cx+x3*scale,y:cy+y3*scale,s:Math.max(0,scale)};
+  }
+
+  function draw(){
+    ctx.clearRect(0,0,W,H);
+
+    // Deep space gradient background
+    const bg=ctx.createRadialGradient(W*0.5,H*0.3,0,W*0.5,H*0.5,Math.max(W,H)*0.9);
+    bg.addColorStop(0,'#0d0a2e');
+    bg.addColorStop(0.4,'#070518');
+    bg.addColorStop(1,'#020208');
+    ctx.fillStyle=bg;
+    ctx.fillRect(0,0,W,H);
+
+    // Nebula glow blobs
+    const glows=[
+      {x:W*0.2,y:H*0.25,r:W*0.35,c:'rgba(124,58,237,0.13)'},
+      {x:W*0.8,y:H*0.6,r:W*0.3,c:'rgba(37,99,235,0.1)'},
+      {x:W*0.5,y:H*0.8,r:W*0.25,c:'rgba(6,182,212,0.07)'},
+      {x:W*0.1,y:H*0.7,r:W*0.2,c:'rgba(168,85,247,0.09)'},
+    ];
+    glows.forEach(g=>{
+      const gr=ctx.createRadialGradient(g.x,g.y,0,g.x,g.y,g.r);
+      gr.addColorStop(0,g.c);
+      gr.addColorStop(1,'transparent');
+      ctx.fillStyle=gr;
+      ctx.fillRect(0,0,W,H);
+    });
+
+    // 3D GRID WAVE
+    const GW=COLS,GH=ROWS;
+    // Draw horizontal lines
+    for(let r=0;r<=GH;r++){
+      ctx.beginPath();
+      let first=true;
+      for(let c2=0;c2<=GW;c2++){
+        const gx=c2/GW,gy=r/GH;
+        const wave=Math.sin(gx*5+t)*18+Math.cos(gy*4+t*0.7)*12;
+        const depth=gy*180;
+        const p=project(gx,gy,wave+depth);
+        const alpha=0.04+gy*0.12;
+        if(first){ctx.moveTo(p.x,p.y);first=false;}
+        else ctx.lineTo(p.x,p.y);
+      }
+      const lineAlpha=0.03+r/GH*0.1;
+      ctx.strokeStyle=`rgba(124,58,237,${lineAlpha})`;
+      ctx.lineWidth=0.6;
+      ctx.stroke();
+    }
+    // Draw vertical lines
+    for(let c2=0;c2<=GW;c2++){
+      ctx.beginPath();
+      let first=true;
+      for(let r=0;r<=GH;r++){
+        const gx=c2/GW,gy=r/GH;
+        const wave=Math.sin(gx*5+t)*18+Math.cos(gy*4+t*0.7)*12;
+        const depth=gy*180;
+        const p=project(gx,gy,wave+depth);
+        if(first){ctx.moveTo(p.x,p.y);first=false;}
+        else ctx.lineTo(p.x,p.y);
+      }
+      const lineAlpha=0.02+c2/GW*0.06;
+      ctx.strokeStyle=`rgba(99,102,241,${lineAlpha})`;
+      ctx.lineWidth=0.5;
+      ctx.stroke();
+    }
+
+    // Glowing intersection dots on grid
+    for(let r=0;r<=GH;r+=2){
+      for(let c2=0;c2<=GW;c2+=2){
+        const gx=c2/GW,gy=r/GH;
+        const wave=Math.sin(gx*5+t)*18+Math.cos(gy*4+t*0.7)*12;
+        const depth=gy*180;
+        const p=project(gx,gy,wave+depth);
+        const bright=0.5+0.5*Math.sin(gx*8+gy*6+t*2);
+        const alpha=(0.1+bright*0.25)*(0.2+gy*0.8);
+        const radius=0.8+bright*1.2;
+        ctx.beginPath();
+        ctx.arc(p.x,p.y,radius,0,Math.PI*2);
+        ctx.fillStyle=`rgba(168,85,247,${alpha})`;
+        ctx.fill();
+      }
+    }
+
+    // Floating orbs
+    const orbs=[
+      {x:0.18,y:0.3,r:120,c:'rgba(124,58,237,0.18)',sp:0.4},
+      {x:0.82,y:0.55,r:100,c:'rgba(37,99,235,0.14)',sp:0.6},
+      {x:0.5,y:0.7,r:80,c:'rgba(6,182,212,0.1)',sp:0.8},
+    ];
+    orbs.forEach((o,i)=>{
+      const ox=W*(o.x+Math.sin(t*o.sp+i)*0.04);
+      const oy=H*(o.y+Math.cos(t*o.sp*0.7+i)*0.03);
+      const gr=ctx.createRadialGradient(ox,oy,0,ox,oy,o.r);
+      gr.addColorStop(0,o.c);
+      gr.addColorStop(1,'transparent');
+      ctx.fillStyle=gr;
+      ctx.fillRect(0,0,W,H);
+    });
+
+    t+=0.008;
+    requestAnimationFrame(draw);
+  }
+  draw();
+})();
+
+// ── PARTICLES ─────────────────────────────────
+(function(){
+  const c=document.getElementById('ptc'),ctx=c.getContext('2d');
+  let W,H,pts=[];
+  const C=['rgba(168,85,247,','rgba(99,102,241,','rgba(6,182,212,','rgba(255,255,255,'];
+  function resize(){W=c.width=innerWidth;H=c.height=innerHeight;}
+  resize();window.addEventListener('resize',resize);
+  class P{
+    constructor(){this.reset(true);}
+    reset(i){
+      this.x=Math.random()*W;this.y=i?Math.random()*H:H+5;
+      this.r=Math.random()*1.8+.2;
+      this.vx=(Math.random()-.5)*.2;this.vy=-(Math.random()*.4+.1);
+      this.a=Math.random()*.5+.1;
+      this.col=C[Math.floor(Math.random()*C.length)];
+      this.life=0;this.ml=Math.random()*200+100;
+      this.twinkle=Math.random()*Math.PI*2;
+    }
+    update(){this.x+=this.vx;this.y+=this.vy;this.life++;this.twinkle+=0.05;if(this.life>this.ml||this.y<-5)this.reset();}
+    draw(){
+      const p=this.life/this.ml;
+      const tw=0.5+0.5*Math.sin(this.twinkle);
+      const a=this.a*tw*(p<.1?p*10:p>.8?(1-p)*5:1);
+      ctx.beginPath();ctx.arc(this.x,this.y,this.r,0,Math.PI*2);
+      ctx.fillStyle=this.col+a+')';ctx.fill();
+    }
+  }
+  for(let i=0;i<120;i++)pts.push(new P());
+  (function loop(){ctx.clearRect(0,0,W,H);pts.forEach(p=>{p.update();p.draw();});requestAnimationFrame(loop);})();
+})();
+
+function initReveal(){const obs=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('vis');}),{threshold:.08,rootMargin:'0px 0px -20px 0px'});document.querySelectorAll('.rv:not(.vis)').forEach(el=>obs.observe(el));}
+function initCounters(){const obs=new IntersectionObserver(e=>e.forEach(x=>{if(!x.isIntersecting||x.target.dataset.done)return;x.target.dataset.done='1';const t=+x.target.dataset.t,start=performance.now();(function up(now){const p=Math.min((now-start)/1800,1),e=1-Math.pow(1-p,3);x.target.textContent=Math.floor(t*e);if(p<1)requestAnimationFrame(up);else x.target.textContent=t;})(start);}),{threshold:.5});document.querySelectorAll('[data-t]:not([data-done])').forEach(el=>obs.observe(el));}
+let calY,calM,selDate=null,selT=null;
+const MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
+function initCal(){const n=new Date();calY=n.getFullYear();calM=n.getMonth();renderCal();}
+function renderCal(){document.getElementById('calLabel').textContent=MONTHS[calM]+' '+calY;const grid=document.getElementById('calGrid');grid.innerHTML='';const first=new Date(calY,calM,1).getDay(),days=new Date(calY,calM+1,0).getDate(),today=new Date();today.setHours(0,0,0,0);for(let i=0;i<first;i++){const d=document.createElement('div');d.className='cday empty';grid.appendChild(d);}for(let d=1;d<=days;d++){const el=document.createElement('div');const date=new Date(calY,calM,d);const isPast=date<today,isToday=date.getTime()===today.getTime(),isSel=selDate&&selDate.getTime()===date.getTime();el.className='cday'+(isPast?' past':' avail')+(isToday?' today':'')+(isSel?' sel':'');el.textContent=d;if(!isPast)el.onclick=()=>pickDate(date,el);grid.appendChild(el);}}
+function pickDate(date,el){selDate=date;document.querySelectorAll('.cday.sel').forEach(d=>d.classList.remove('sel'));el.classList.add('sel');}
+function prevMonth(){calM--;if(calM<0){calM=11;calY--;}renderCal();}
+function nextMonth(){calM++;if(calM>11){calM=0;calY++;}renderCal();}
+function selTime(el){document.querySelectorAll('.tslot.sel').forEach(s=>s.classList.remove('sel'));el.classList.add('sel');selT=el.textContent;}
+function submitBook(){const name=document.getElementById('fname').value.trim(),phone=document.getElementById('fphone').value.trim(),biz=document.getElementById('fbiz').value.trim();if(!selDate){alert('Please select a date.');return;}if(!selT){alert('Please select a time slot.');return;}if(!name){alert('Please enter your name.');return;}if(!phone){alert('Please enter your phone number.');return;}const ds=selDate.toLocaleDateString('en-IN',{weekday:'long',year:'numeric',month:'long',day:'numeric'});const msg='Hi AUTOMATA AI! I want to book a strategy call.\n\nDate: '+ds+'\nTime: '+selT+' IST\nName: '+name+'\nPhone: '+phone+'\nBusiness: '+(biz||'Not specified')+'\n\nPlease confirm my slot!';document.getElementById('formInner').style.display='none';document.getElementById('bsuccess').style.display='block';setTimeout(()=>window.open('https://wa.me/917673962811?text='+encodeURIComponent(msg),'_blank'),600);}
+document.addEventListener('DOMContentLoaded',()=>{initReveal();initCounters();initCal();});
+function toggleFaq(el){
+  const isOpen=el.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(f=>f.classList.remove('open'));
+  if(!isOpen)el.classList.add('open');
+}
+</script>
+</div>
+</body>
+</html>
